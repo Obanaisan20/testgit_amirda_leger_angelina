@@ -14,7 +14,7 @@ public class Testgit_amirda_leger_angelina {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("A : a completer");
+        System.out.println("A : Salut c'est Theo");
         System.out.println("B : a completer");
         System.out.println("C : a completer");
         
