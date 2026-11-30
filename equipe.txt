@@ -1,1 +1,2 @@
-Objectif = programmer ensemble 
+Objectif = programmer ensemble et tester ensemble
+
